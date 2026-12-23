@@ -1,0 +1,840 @@
+[
+  {
+    "qa_id": "QA-001",
+    "question": "What is Aarav Shah's insurance ID?",
+    "expected_answer": "INS-73137",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-002",
+    "question": "Which doctor referred Aarav Shah?",
+    "expected_answer": "Dr. Priya Nair",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-003",
+    "question": "What is Elena Rostova's insurance ID?",
+    "expected_answer": "INS-48291",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-004",
+    "question": "Which doctor referred Elena Rostova?",
+    "expected_answer": "Dr. Marcus Vance",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-005",
+    "question": "What is Liam O'Connor's insurance ID?",
+    "expected_answer": "INS-61904",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-006",
+    "question": "Which doctor referred Liam O'Connor?",
+    "expected_answer": "Dr. Hannah Kim",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-007",
+    "question": "What is Sofia Morales's insurance ID?",
+    "expected_answer": "INS-88412",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-008",
+    "question": "Which doctor referred Sofia Morales?",
+    "expected_answer": "Dr. David Chen",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-009",
+    "question": "What is Noah Takahashi's insurance ID?",
+    "expected_answer": "INS-29540",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-010",
+    "question": "Which doctor referred Noah Takahashi?",
+    "expected_answer": "Dr. Rachel Green",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-011",
+    "question": "What is Maya Patel's insurance ID?",
+    "expected_answer": "INS-50718",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-012",
+    "question": "Which doctor referred Maya Patel?",
+    "expected_answer": "Dr. Omar Farooq",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-013",
+    "question": "What is Daniel Brooks's insurance ID?",
+    "expected_answer": "INS-19384",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-020",
+      "DOC-021"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-014",
+    "question": "Which doctor referred Daniel Brooks?",
+    "expected_answer": "Dr. Susan Alvarez",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-019",
+      "DOC-021"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-015",
+    "question": "What is Chloe Bernard's insurance ID?",
+    "expected_answer": "INS-64023",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-023",
+      "DOC-024"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-016",
+    "question": "Which doctor referred Chloe Bernard?",
+    "expected_answer": "Dr. Kenneth Wu",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-022",
+      "DOC-024"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "exact_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-017",
+    "question": "What procedure or treatment was requested for Aarav Shah?",
+    "expected_answer": "MRI Lumbar Spine without Contrast",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-018",
+    "question": "What procedure or treatment was requested for Elena Rostova?",
+    "expected_answer": "CT Coronary Angiography",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-019",
+    "question": "What procedure or treatment was requested for Liam O'Connor?",
+    "expected_answer": "Arthroscopic Right Knee Meniscectomy",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-020",
+    "question": "What procedure or treatment was requested for Sofia Morales?",
+    "expected_answer": "Upper GI Endoscopy (EGD)",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-021",
+    "question": "What procedure or treatment was requested for Noah Takahashi?",
+    "expected_answer": "Polysomnography Sleep Study",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-022",
+    "question": "What procedure or treatment was requested for Maya Patel?",
+    "expected_answer": "MRI Brain with and without Contrast",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-023",
+    "question": "What procedure or treatment was requested for Daniel Brooks?",
+    "expected_answer": "PET-CT Whole Body Scan",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-019",
+      "DOC-020"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-024",
+    "question": "What procedure or treatment was requested for Chloe Bernard?",
+    "expected_answer": "Physical Therapy Outpatient 12 Visits",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-022",
+      "DOC-023"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-025",
+    "question": "What procedure or treatment was requested for Victor Mensah?",
+    "expected_answer": "Cardiac Echocardiogram Transthoracic",
+    "patient_id": "PAT-009",
+    "relevant_document_ids": [
+      "DOC-025",
+      "DOC-026",
+      "DOC-027"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-026",
+    "question": "What procedure or treatment was requested for Grace Lindqvist?",
+    "expected_answer": "CT Sinus without Contrast",
+    "patient_id": "PAT-010",
+    "relevant_document_ids": [
+      "DOC-028",
+      "DOC-029",
+      "DOC-030"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-027",
+    "question": "What procedure or treatment was requested for Tariq Al-Mansoor?",
+    "expected_answer": "Epidural Steroid Injection L4-L5",
+    "patient_id": "PAT-011",
+    "relevant_document_ids": [
+      "DOC-031",
+      "DOC-032",
+      "DOC-033"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-028",
+    "question": "What procedure or treatment was requested for Hannah Kowalski?",
+    "expected_answer": "DEXA Bone Density Scan",
+    "patient_id": "PAT-012",
+    "relevant_document_ids": [
+      "DOC-034",
+      "DOC-035",
+      "DOC-036"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "semantic_lookup",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-029",
+    "question": "Is Aarav Shah's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1984-03-14 is consistent across documents.",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-030",
+    "question": "Which facility and insurance carrier are associated with Aarav Shah's care?",
+    "expected_answer": "Metro Imaging & Diagnostics and BlueHorizon Health Plan",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-031",
+    "question": "Is Elena Rostova's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1976-11-02 is consistent across documents.",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-032",
+    "question": "Which facility and insurance carrier are associated with Elena Rostova's care?",
+    "expected_answer": "Heartland Cardiac Center and Aegis Care Mutual",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-033",
+    "question": "Is Liam O'Connor's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1991-07-23 is consistent across documents.",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-034",
+    "question": "Which facility and insurance carrier are associated with Liam O'Connor's care?",
+    "expected_answer": "OrthoCare Surgical Pavilion and Summit National Insurance",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-035",
+    "question": "Is Sofia Morales's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1969-01-19 is consistent across documents.",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-036",
+    "question": "Which facility and insurance carrier are associated with Sofia Morales's care?",
+    "expected_answer": "Valley Digestive Clinic and ClearPath Health",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-037",
+    "question": "Is Noah Takahashi's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1988-09-30 is consistent across documents.",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-038",
+    "question": "Which facility and insurance carrier are associated with Noah Takahashi's care?",
+    "expected_answer": "Cascade Sleep Institute and Pacific Meridian Health",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-039",
+    "question": "Is Maya Patel's date of birth consistent across all documents?",
+    "expected_answer": "Yes, the date of birth 1995-05-08 is consistent across documents.",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-040",
+    "question": "Which facility and insurance carrier are associated with Maya Patel's care?",
+    "expected_answer": "NeuroScience Imaging Hub and UnitedCare Alliance",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "cross_document_reasoning",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-041",
+    "question": "What is the insurance ID listed in referral document DOC-019 for Daniel Brooks?",
+    "expected_answer": "Insufficient evidence: Insurance ID is not provided in this document.",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-019"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-042",
+    "question": "Which referring doctor is listed in insurance document DOC-020 for Daniel Brooks?",
+    "expected_answer": "Insufficient evidence: Referring doctor is not listed in this document.",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-020"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-043",
+    "question": "What procedure is listed in authorization document DOC-021 for Daniel Brooks?",
+    "expected_answer": "Insufficient evidence: Requested procedure is not specified in this document.",
+    "patient_id": "PAT-007",
+    "relevant_document_ids": [
+      "DOC-021"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-044",
+    "question": "What is the insurance ID listed in referral document DOC-022 for Chloe Bernard?",
+    "expected_answer": "Insufficient evidence: Insurance ID is not provided in this document.",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-022"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-045",
+    "question": "Which referring doctor is listed in insurance document DOC-023 for Chloe Bernard?",
+    "expected_answer": "Insufficient evidence: Referring doctor is not listed in this document.",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-023"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-046",
+    "question": "What procedure is listed in authorization document DOC-024 for Chloe Bernard?",
+    "expected_answer": "Insufficient evidence: Requested procedure is not specified in this document.",
+    "patient_id": "PAT-008",
+    "relevant_document_ids": [
+      "DOC-024"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "missing_information",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-047",
+    "question": "Is Victor Mensah's date of birth consistent across documents?",
+    "expected_answer": "Conflict detected in date of birth across documents for Victor Mensah.",
+    "patient_id": "PAT-009",
+    "relevant_document_ids": [
+      "DOC-025",
+      "DOC-026",
+      "DOC-027"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-048",
+    "question": "Are there any conflicting identifiers across Victor Mensah's records?",
+    "expected_answer": "Yes, conflicting values exist for date_of_birth and insurance_id across Victor Mensah's documents.",
+    "patient_id": "PAT-009",
+    "relevant_document_ids": [
+      "DOC-025",
+      "DOC-026",
+      "DOC-027"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-049",
+    "question": "Does Victor Mensah's authorization form match the referral insurance ID?",
+    "expected_answer": "No, the authorization form contains a conflicting insurance ID (INS-77451-ALT vs INS-77451).",
+    "patient_id": "PAT-009",
+    "relevant_document_ids": [
+      "DOC-025",
+      "DOC-026",
+      "DOC-027"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-050",
+    "question": "Is Grace Lindqvist's date of birth consistent across documents?",
+    "expected_answer": "Conflict detected in date of birth across documents for Grace Lindqvist.",
+    "patient_id": "PAT-010",
+    "relevant_document_ids": [
+      "DOC-028",
+      "DOC-029",
+      "DOC-030"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-051",
+    "question": "Are there any conflicting identifiers across Grace Lindqvist's records?",
+    "expected_answer": "Yes, conflicting values exist for date_of_birth and insurance_id across Grace Lindqvist's documents.",
+    "patient_id": "PAT-010",
+    "relevant_document_ids": [
+      "DOC-028",
+      "DOC-029",
+      "DOC-030"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-052",
+    "question": "Does Grace Lindqvist's authorization form match the referral insurance ID?",
+    "expected_answer": "No, the authorization form contains a conflicting insurance ID (INS-35609-ALT vs INS-35609).",
+    "patient_id": "PAT-010",
+    "relevant_document_ids": [
+      "DOC-028",
+      "DOC-029",
+      "DOC-030"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "conflicting_information",
+    "is_answerable": true
+  },
+  {
+    "qa_id": "QA-053",
+    "question": "What is Aarav Shah's blood pressure reading from his last physical?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-001",
+    "relevant_document_ids": [
+      "DOC-001",
+      "DOC-002",
+      "DOC-003",
+      "DOC-037"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-054",
+    "question": "What is Elena Rostova's home street address and phone number?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-002",
+    "relevant_document_ids": [
+      "DOC-004",
+      "DOC-005",
+      "DOC-006"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-055",
+    "question": "What prescription dosage of ibuprofen was Liam O'Connor given?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-003",
+    "relevant_document_ids": [
+      "DOC-007",
+      "DOC-008",
+      "DOC-009"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-056",
+    "question": "How much is Sofia Morales's annual insurance deductible in dollars?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-004",
+    "relevant_document_ids": [
+      "DOC-010",
+      "DOC-011",
+      "DOC-012"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-057",
+    "question": "What is Noah Takahashi's employer name?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-005",
+    "relevant_document_ids": [
+      "DOC-013",
+      "DOC-014",
+      "DOC-015"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-058",
+    "question": "What allergy medications is Maya Patel currently taking?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-006",
+    "relevant_document_ids": [
+      "DOC-016",
+      "DOC-017",
+      "DOC-018"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-059",
+    "question": "What is Tariq Al-Mansoor's surgical copay percentage?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-011",
+    "relevant_document_ids": [
+      "DOC-031",
+      "DOC-032",
+      "DOC-033"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-060",
+    "question": "When was Hannah Kowalski's previous bone density scan performed?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": "PAT-012",
+    "relevant_document_ids": [
+      "DOC-034",
+      "DOC-035",
+      "DOC-036"
+    ],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  },
+  {
+    "qa_id": "QA-061",
+    "question": "What is the hospital's annual revenue for 2025?",
+    "expected_answer": "Insufficient evidence in the provided documents to answer this question.",
+    "patient_id": null,
+    "relevant_document_ids": [],
+    "relevant_chunk_ids": [],
+    "category": "unanswerable",
+    "is_answerable": false
+  }
+]

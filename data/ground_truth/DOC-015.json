@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-015",
+  "patient_id": "PAT-005",
+  "document_type": "authorization",
+  "scenario": "complete",
+  "filename": "DOC-015_authorization_PAT-005.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Noah Takahashi",
+      "evidence": "Patient Name: Noah Takahashi",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1988-09-30",
+      "evidence": "Date of Birth: 1988-09-30",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Polysomnography Sleep Study",
+      "evidence": "Requested Procedure: Polysomnography Sleep Study",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-29540",
+      "evidence": "Insurance ID: INS-29540",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Rachel Green",
+      "evidence": "Referring Doctor: Dr. Rachel Green",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

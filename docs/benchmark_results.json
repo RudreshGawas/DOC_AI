@@ -1,0 +1,475 @@
+{
+  "dataset_validation": {
+    "valid": true,
+    "total_documents": 45,
+    "total_qa_pairs": 61,
+    "scenario_counts": {
+      "complete": 20,
+      "missing_fields": 6,
+      "conflicting_values": 6,
+      "different_layouts": 6,
+      "duplicate": 1,
+      "ambiguous_text": 3,
+      "scanned_style": 3
+    },
+    "type_counts": {
+      "referral": 15,
+      "insurance": 15,
+      "authorization": 15
+    },
+    "qa_category_counts": {
+      "exact_lookup": 16,
+      "semantic_lookup": 12,
+      "cross_document_reasoning": 12,
+      "missing_information": 6,
+      "conflicting_information": 6,
+      "unanswerable": 9
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "benchmark_summary": {
+    "run_id": "EVAL-AA81E135",
+    "created_at": "2026-12-12T06:47:36.487628Z",
+    "chunk_size": 500,
+    "chunk_overlap": 75,
+    "top_k": 5,
+    "model_used": "offline_deterministic",
+    "retrieval_metrics": [
+      {
+        "mode": "bm25",
+        "top_k": 5,
+        "num_queries": 60,
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.9,
+        "mrr": 0.9833,
+        "ndcg_at_k": 0.9871,
+        "avg_latency_ms": 0.13
+      },
+      {
+        "mode": "dense",
+        "top_k": 5,
+        "num_queries": 60,
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.9,
+        "mrr": 0.9917,
+        "ndcg_at_k": 0.9895,
+        "avg_latency_ms": 0.82
+      },
+      {
+        "mode": "hybrid",
+        "top_k": 5,
+        "num_queries": 60,
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.9,
+        "mrr": 0.9833,
+        "ndcg_at_k": 0.9871,
+        "avg_latency_ms": 1.27
+      },
+      {
+        "mode": "hybrid_rerank",
+        "top_k": 5,
+        "num_queries": 60,
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.9,
+        "mrr": 0.9833,
+        "ndcg_at_k": 0.9871,
+        "avg_latency_ms": 1.16
+      }
+    ],
+    "answer_metrics": [
+      {
+        "mode": "bm25",
+        "num_queries": 61,
+        "exact_match": 0.7049,
+        "token_f1": 0.9171,
+        "faithfulness": 0.8951,
+        "answer_relevancy": 0.8734,
+        "citation_accuracy": 1.0,
+        "abstention_accuracy": 1.0,
+        "avg_latency_ms": 0.16,
+        "total_tokens": 0,
+        "total_cost_usd": 0.0
+      },
+      {
+        "mode": "dense",
+        "num_queries": 61,
+        "exact_match": 0.7049,
+        "token_f1": 0.9171,
+        "faithfulness": 0.8951,
+        "answer_relevancy": 0.8734,
+        "citation_accuracy": 1.0,
+        "abstention_accuracy": 1.0,
+        "avg_latency_ms": 0.84,
+        "total_tokens": 0,
+        "total_cost_usd": 0.0
+      },
+      {
+        "mode": "hybrid",
+        "num_queries": 61,
+        "exact_match": 0.7049,
+        "token_f1": 0.9171,
+        "faithfulness": 0.8951,
+        "answer_relevancy": 0.8734,
+        "citation_accuracy": 1.0,
+        "abstention_accuracy": 1.0,
+        "avg_latency_ms": 1.4,
+        "total_tokens": 0,
+        "total_cost_usd": 0.0
+      },
+      {
+        "mode": "hybrid_rerank",
+        "num_queries": 61,
+        "exact_match": 0.7049,
+        "token_f1": 0.9171,
+        "faithfulness": 0.8951,
+        "answer_relevancy": 0.8734,
+        "citation_accuracy": 1.0,
+        "abstention_accuracy": 1.0,
+        "avg_latency_ms": 1.21,
+        "total_tokens": 0,
+        "total_cost_usd": 0.0
+      }
+    ],
+    "extraction_metrics": {
+      "method": "structured_llm",
+      "num_documents": 45,
+      "overall_precision": 1.0,
+      "overall_recall": 0.9296,
+      "overall_f1": 0.9635,
+      "state_accuracy": 0.9333,
+      "evidence_accuracy": 0.9296,
+      "per_field_f1": {
+        "patient_name": 0.9655,
+        "date_of_birth": 0.963,
+        "insurance_id": 0.9639,
+        "referring_doctor": 0.9639,
+        "requested_procedure": 0.961
+      }
+    },
+    "failure_cases": [
+      {
+        "item_id": "DOC-043:patient_name",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Ethan Goldberg"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-043:date_of_birth",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "1967-09-12"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-043:insurance_id",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "INS-26783"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-043:referring_doctor",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Dr. Monica Bell"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-043:requested_procedure",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Colonoscopy Diagnostic Screening"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-044:patient_name",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Ethan Goldberg"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-044:date_of_birth",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "1967-09-12"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-044:insurance_id",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "INS-26783"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-044:referring_doctor",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Dr. Monica Bell"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-044:requested_procedure",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Colonoscopy Diagnostic Screening"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-045:patient_name",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Ethan Goldberg"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-045:date_of_birth",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "1967-09-12"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-045:insurance_id",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "INS-26783"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-045:referring_doctor",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Dr. Monica Bell"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      },
+      {
+        "item_id": "DOC-045:requested_procedure",
+        "stage": "extraction",
+        "category": "scanned_style",
+        "reason": "Extraction mismatch in scanned_style doc",
+        "expected": {
+          "state": "present",
+          "value": "Colonoscopy Diagnostic Screening"
+        },
+        "predicted": {
+          "state": "absent",
+          "value": null
+        }
+      }
+    ]
+  },
+  "extraction_comparison": [
+    {
+      "method": "regex",
+      "num_documents": 45,
+      "overall_precision": 1.0,
+      "overall_recall": 0.9296,
+      "overall_f1": 0.9635,
+      "state_accuracy": 0.9333,
+      "evidence_accuracy": 0.9296,
+      "per_field_f1": {
+        "patient_name": 0.9655,
+        "date_of_birth": 0.963,
+        "insurance_id": 0.9639,
+        "referring_doctor": 0.9639,
+        "requested_procedure": 0.961
+      }
+    },
+    {
+      "method": "prompt_llm",
+      "num_documents": 45,
+      "overall_precision": 1.0,
+      "overall_recall": 0.9296,
+      "overall_f1": 0.9635,
+      "state_accuracy": 0.9333,
+      "evidence_accuracy": 0.9296,
+      "per_field_f1": {
+        "patient_name": 0.9655,
+        "date_of_birth": 0.963,
+        "insurance_id": 0.9639,
+        "referring_doctor": 0.9639,
+        "requested_procedure": 0.961
+      }
+    },
+    {
+      "method": "structured_llm",
+      "num_documents": 45,
+      "overall_precision": 1.0,
+      "overall_recall": 0.9296,
+      "overall_f1": 0.9635,
+      "state_accuracy": 0.9333,
+      "evidence_accuracy": 0.9296,
+      "per_field_f1": {
+        "patient_name": 0.9655,
+        "date_of_birth": 0.963,
+        "insurance_id": 0.9639,
+        "referring_doctor": 0.9639,
+        "requested_procedure": 0.961
+      }
+    }
+  ],
+  "chunking_comparison": [
+    {
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "num_queries": 60,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.9,
+      "mrr": 0.9833,
+      "ndcg_at_k": 0.9871,
+      "avg_latency_ms": 1.21,
+      "preset": "A",
+      "chunk_size": 300,
+      "chunk_overlap": 50,
+      "num_chunks": 48
+    },
+    {
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "num_queries": 60,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.9,
+      "mrr": 0.9833,
+      "ndcg_at_k": 0.9871,
+      "avg_latency_ms": 1.15,
+      "preset": "B",
+      "chunk_size": 500,
+      "chunk_overlap": 75,
+      "num_chunks": 48
+    },
+    {
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "num_queries": 60,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.9,
+      "mrr": 0.9833,
+      "ndcg_at_k": 0.9871,
+      "avg_latency_ms": 1.21,
+      "preset": "C",
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "num_chunks": 48
+    }
+  ],
+  "finetuning_splits": {
+    "total": 42,
+    "train": 26,
+    "val": 6,
+    "test": 10
+  },
+  "lora_baseline_comparison": {
+    "test_samples": 10,
+    "rule_baseline": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "supervised_tfidf": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "conclusion": "Rule-based and structured prompting baselines already achieve near-ceiling accuracy on clean administrative templates; LoRA fine-tuning is justified primarily when deploying a compact local model offline or adapting to highly noisy unseen layouts."
+  }
+}

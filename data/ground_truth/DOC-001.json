@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-001",
+  "patient_id": "PAT-001",
+  "document_type": "referral",
+  "scenario": "complete",
+  "filename": "DOC-001_referral_PAT-001.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Aarav Shah",
+      "evidence": "Patient Name: Aarav Shah",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1984-03-14",
+      "evidence": "Date of Birth: 1984-03-14",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "MRI Lumbar Spine without Contrast",
+      "evidence": "Requested Procedure: MRI Lumbar Spine without Contrast",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-73137",
+      "evidence": "Insurance ID: INS-73137",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Priya Nair",
+      "evidence": "Referring Doctor: Dr. Priya Nair",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

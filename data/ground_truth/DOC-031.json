@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-031",
+  "patient_id": "PAT-011",
+  "document_type": "referral",
+  "scenario": "different_layouts",
+  "filename": "DOC-031_referral_PAT-011.pdf",
+  "layout_variant": "tabular_multipage",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Tariq Al-Mansoor",
+      "evidence": "Tariq Al-Mansoor",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1979-02-22",
+      "evidence": "1979-02-22",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Epidural Steroid Injection L4-L5",
+      "evidence": "Requested Procedure: Epidural Steroid Injection L4-L5",
+      "page_number": 2,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-91205",
+      "evidence": "INS-91205",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Laura Bennett",
+      "evidence": "Referring Doctor: Dr. Laura Bennett",
+      "page_number": 2,
+      "confidence": 1.0
+    }
+  }
+}

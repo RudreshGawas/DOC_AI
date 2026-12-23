@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-043",
+  "patient_id": "PAT-015",
+  "document_type": "referral",
+  "scenario": "scanned_style",
+  "filename": "DOC-043_referral_PAT-015.pdf",
+  "layout_variant": "scanned_image",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Ethan Goldberg",
+      "evidence": "Patient Name: Ethan Goldberg",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1967-09-12",
+      "evidence": "Date of Birth: 1967-09-12",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Colonoscopy Diagnostic Screening",
+      "evidence": "Requested Procedure: Colonoscopy Diagnostic Screening",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-26783",
+      "evidence": "Insurance ID: INS-26783",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Monica Bell",
+      "evidence": "Referring Doctor: Dr. Monica Bell",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

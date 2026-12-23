@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-022",
+  "patient_id": "PAT-008",
+  "document_type": "referral",
+  "scenario": "missing_fields",
+  "filename": "DOC-022_referral_PAT-008.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Chloe Bernard",
+      "evidence": "Patient Name: Chloe Bernard",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1980-06-27",
+      "evidence": "Date of Birth: 1980-06-27",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Physical Therapy Outpatient 12 Visits",
+      "evidence": "Requested Procedure: Physical Therapy Outpatient 12 Visits",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "absent",
+      "value": null,
+      "evidence": null,
+      "page_number": null,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Kenneth Wu",
+      "evidence": "Referring Doctor: Dr. Kenneth Wu",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

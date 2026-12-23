@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-027",
+  "patient_id": "PAT-009",
+  "document_type": "authorization",
+  "scenario": "conflicting_values",
+  "filename": "DOC-027_authorization_PAT-009.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Victor Mensah",
+      "evidence": "Patient Name: Victor Mensah",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1964-04-05",
+      "evidence": "Date of Birth: 1964-04-05",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Cardiac Echocardiogram Transthoracic",
+      "evidence": "Requested Procedure: Cardiac Echocardiogram Transthoracic",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-77451-ALT",
+      "evidence": "Insurance ID: INS-77451-ALT",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Angela Foster",
+      "evidence": "Referring Doctor: Dr. Angela Foster",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

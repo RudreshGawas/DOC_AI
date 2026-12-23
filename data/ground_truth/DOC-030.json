@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-030",
+  "patient_id": "PAT-010",
+  "document_type": "authorization",
+  "scenario": "conflicting_values",
+  "filename": "DOC-030_authorization_PAT-010.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Grace Lindqvist",
+      "evidence": "Patient Name: Grace Lindqvist",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1993-08-16",
+      "evidence": "Date of Birth: 1993-08-16",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "CT Sinus without Contrast",
+      "evidence": "Requested Procedure: CT Sinus without Contrast",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-35609-ALT",
+      "evidence": "Insurance ID: INS-35609-ALT",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Benjamin Scott",
+      "evidence": "Referring Doctor: Dr. Benjamin Scott",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

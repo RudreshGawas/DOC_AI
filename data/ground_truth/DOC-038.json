@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-038",
+  "patient_id": "PAT-013",
+  "document_type": "insurance",
+  "scenario": "complete",
+  "filename": "DOC-038_insurance_PAT-013.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Lucas Ferreira",
+      "evidence": "Patient Name: Lucas Ferreira",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1975-07-04",
+      "evidence": "Date of Birth: 1975-07-04",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "EMG Nerve Conduction Study",
+      "evidence": "Requested Procedure: EMG Nerve Conduction Study",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-53920",
+      "evidence": "Insurance ID: INS-53920",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Emily Stone",
+      "evidence": "Referring Doctor: Dr. Emily Stone",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

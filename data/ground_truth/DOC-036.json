@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-036",
+  "patient_id": "PAT-012",
+  "document_type": "authorization",
+  "scenario": "different_layouts",
+  "filename": "DOC-036_authorization_PAT-012.pdf",
+  "layout_variant": "tabular_multipage",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Hannah Kowalski",
+      "evidence": "Hannah Kowalski",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1986-10-09",
+      "evidence": "1986-10-09",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "DEXA Bone Density Scan",
+      "evidence": "Requested Procedure: DEXA Bone Density Scan",
+      "page_number": 2,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-44817",
+      "evidence": "INS-44817",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Samuel Park",
+      "evidence": "Referring Doctor: Dr. Samuel Park",
+      "page_number": 2,
+      "confidence": 1.0
+    }
+  }
+}

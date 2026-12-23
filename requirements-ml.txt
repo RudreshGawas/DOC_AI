@@ -1,0 +1,8 @@
+# Optional / Advanced ML Dependencies (Phase 9 LoRA Fine-Tuning & Optional OCR/RAGAS)
+torch>=2.4.0
+transformers>=4.46.0
+peft>=0.13.0
+accelerate>=1.0.0
+datasets>=3.0.0
+ragas>=0.2.0
+pytesseract>=0.3.13

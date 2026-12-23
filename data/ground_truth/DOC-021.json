@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-021",
+  "patient_id": "PAT-007",
+  "document_type": "authorization",
+  "scenario": "missing_fields",
+  "filename": "DOC-021_authorization_PAT-007.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Daniel Brooks",
+      "evidence": "Patient Name: Daniel Brooks",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1972-12-11",
+      "evidence": "Date of Birth: 1972-12-11",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "absent",
+      "value": null,
+      "evidence": null,
+      "page_number": null,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-19384",
+      "evidence": "Insurance ID: INS-19384",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Susan Alvarez",
+      "evidence": "Referring Doctor: Dr. Susan Alvarez",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

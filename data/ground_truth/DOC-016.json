@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-016",
+  "patient_id": "PAT-006",
+  "document_type": "referral",
+  "scenario": "complete",
+  "filename": "DOC-016_referral_PAT-006.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Maya Patel",
+      "evidence": "Patient Name: Maya Patel",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1995-05-08",
+      "evidence": "Date of Birth: 1995-05-08",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "MRI Brain with and without Contrast",
+      "evidence": "Requested Procedure: MRI Brain with and without Contrast",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-50718",
+      "evidence": "Insurance ID: INS-50718",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Omar Farooq",
+      "evidence": "Referring Doctor: Dr. Omar Farooq",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

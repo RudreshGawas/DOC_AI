@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-004",
+  "patient_id": "PAT-002",
+  "document_type": "referral",
+  "scenario": "complete",
+  "filename": "DOC-004_referral_PAT-002.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Elena Rostova",
+      "evidence": "Patient Name: Elena Rostova",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1976-11-02",
+      "evidence": "Date of Birth: 1976-11-02",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "CT Coronary Angiography",
+      "evidence": "Requested Procedure: CT Coronary Angiography",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-48291",
+      "evidence": "Insurance ID: INS-48291",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Marcus Vance",
+      "evidence": "Referring Doctor: Dr. Marcus Vance",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-042",
+  "patient_id": "PAT-014",
+  "document_type": "authorization",
+  "scenario": "ambiguous_text",
+  "filename": "DOC-042_authorization_PAT-014.pdf",
+  "layout_variant": "narrative",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Nadia Volkov",
+      "evidence": "Patient Name: Nadia Volkov",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "ambiguous",
+      "value": null,
+      "evidence": "Date of Birth: 1990-01-28 (unverified; intake note also lists 1990-01-01)",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "ambiguous",
+      "value": null,
+      "evidence": "Requested Procedure: MRI Right Shoulder without Contrast or alternative diagnostic CT pending specialist review",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-80164",
+      "evidence": "Insurance ID: INS-80164",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Gregory Adams",
+      "evidence": "Referring Doctor: Dr. Gregory Adams",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

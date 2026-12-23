@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-007",
+  "patient_id": "PAT-003",
+  "document_type": "referral",
+  "scenario": "complete",
+  "filename": "DOC-007_referral_PAT-003.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Liam O'Connor",
+      "evidence": "Patient Name: Liam O'Connor",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1991-07-23",
+      "evidence": "Date of Birth: 1991-07-23",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Arthroscopic Right Knee Meniscectomy",
+      "evidence": "Requested Procedure: Arthroscopic Right Knee Meniscectomy",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-61904",
+      "evidence": "Insurance ID: INS-61904",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. Hannah Kim",
+      "evidence": "Referring Doctor: Dr. Hannah Kim",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}

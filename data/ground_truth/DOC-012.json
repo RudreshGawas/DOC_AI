@@ -1,0 +1,46 @@
+{
+  "document_id": "DOC-012",
+  "patient_id": "PAT-004",
+  "document_type": "authorization",
+  "scenario": "complete",
+  "filename": "DOC-012_authorization_PAT-004.pdf",
+  "layout_variant": "standard",
+  "duplicate_of": null,
+  "fields": {
+    "patient_name": {
+      "state": "present",
+      "value": "Sofia Morales",
+      "evidence": "Patient Name: Sofia Morales",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "state": "present",
+      "value": "1969-01-19",
+      "evidence": "Date of Birth: 1969-01-19",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "requested_procedure": {
+      "state": "present",
+      "value": "Upper GI Endoscopy (EGD)",
+      "evidence": "Requested Procedure: Upper GI Endoscopy (EGD)",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "insurance_id": {
+      "state": "present",
+      "value": "INS-88412",
+      "evidence": "Insurance ID: INS-88412",
+      "page_number": 1,
+      "confidence": 1.0
+    },
+    "referring_doctor": {
+      "state": "present",
+      "value": "Dr. David Chen",
+      "evidence": "Referring Doctor: Dr. David Chen",
+      "page_number": 1,
+      "confidence": 1.0
+    }
+  }
+}
